@@ -1,4 +1,4 @@
-﻿# E-Learning API Solution
+# E-Learning API Solution
 
 A robust .NET 9 API solution for managing online learning platforms. This solution provides features for course management, lesson materials, user authentication, and progress tracking.
 
